@@ -75,4 +75,4 @@
 
 ## License
 
-本项目基于 [Apache License 2.0](LICENSE) 开源。
+Copyright © 2026 **Merloat**. Licensed under the [Apache License 2.0](LICENSE).
