@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="start_fast"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_fast"
+        android:shortcutShortLabel="@string/shortcut_start_fast_short"
+        android:shortcutLongLabel="@string/shortcut_start_fast_long">
+        <intent
+            android:action="com.shike.fasting.ACTION_SHORTCUT"
+            android:targetPackage="com.shike.fasting"
+            android:targetClass="com.shike.fasting.MainActivity">
+            <extra android:name="shortcut_target" android:value="start_fast" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="log_water"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_water"
+        android:shortcutShortLabel="@string/shortcut_log_water_short"
+        android:shortcutLongLabel="@string/shortcut_log_water_long">
+        <intent
+            android:action="com.shike.fasting.ACTION_SHORTCUT"
+            android:targetPackage="com.shike.fasting"
+            android:targetClass="com.shike.fasting.MainActivity">
+            <extra android:name="shortcut_target" android:value="log_water" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="log_weight"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_weight"
+        android:shortcutShortLabel="@string/shortcut_log_weight_short"
+        android:shortcutLongLabel="@string/shortcut_log_weight_long">
+        <intent
+            android:action="com.shike.fasting.ACTION_SHORTCUT"
+            android:targetPackage="com.shike.fasting"
+            android:targetClass="com.shike.fasting.MainActivity">
+            <extra android:name="shortcut_target" android:value="log_weight" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="daily_checkin"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_checkin"
+        android:shortcutShortLabel="@string/shortcut_checkin_short"
+        android:shortcutLongLabel="@string/shortcut_checkin_long">
+        <intent
+            android:action="com.shike.fasting.ACTION_SHORTCUT"
+            android:targetPackage="com.shike.fasting"
+            android:targetClass="com.shike.fasting.MainActivity">
+            <extra android:name="shortcut_target" android:value="daily_checkin" />
+        </intent>
+    </shortcut>
+</shortcuts>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">食刻</string>
+    <string name="brand_english_name">Fasting</string>
+    <string name="brand_tagline">找到适合自己的饮食节奏</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">今天</string>
+    <string name="nav_calendar">日历</string>
+    <string name="nav_trends">趋势</string>
+    <string name="nav_learn">学习</string>
+
+    <!-- App Shortcuts -->
+    <string name="shortcut_start_fast_short">开始断食</string>
+    <string name="shortcut_start_fast_long">开始一次新的断食计划</string>
+    <string name="shortcut_log_water_short">记录喝水</string>
+    <string name="shortcut_log_water_long">快速记录今日饮水</string>
+    <string name="shortcut_log_weight_short">记录体重</string>
+    <string name="shortcut_log_weight_long">记录当前体重数据</string>
+    <string name="shortcut_checkin_short">今日打卡</string>
+    <string name="shortcut_checkin_long">记录今日身体感受与作息</string>
+
+    <!-- Widgets -->
+    <string name="widget_2x2_name">食刻 · 断食进度 (2×2)</string>
+    <string name="widget_4x2_name">食刻 · 断食节奏 (4×2)</string>
+    <string name="widget_4x4_name">食刻 · 今日概览 (4×4)</string>
+    <string name="widget_desc_2x2">快速查看当前断食进度与剩余时间</string>
+    <string name="widget_desc_4x2">显示断食状态、起止时间与快捷操作</string>
+    <string name="widget_desc_4x4">总览今日断食、饮水、打卡与简要趋势</string>
+
+    <!-- Notification Channels -->
+    <string name="channel_fasting_name">断食进度提醒</string>
+    <string name="channel_fasting_desc">断食即将开始、开始时间、完成目标与进食窗口结束提醒</string>
+    <string name="channel_ongoing_name">断食常驻计时</string>
+    <string name="channel_ongoing_desc">断食进行中在通知栏显示已过时间与快捷操作</string>
+    <string name="channel_water_name">饮水提醒</string>
+    <string name="channel_water_desc">温和提醒补充水分，达标后当日自动暂停</string>
+    <string name="channel_checkin_name">称重与每日打卡</string>
+    <string name="channel_checkin_desc">日常称重、身体感受记录与每周健康总结提醒</string>
+</resources>

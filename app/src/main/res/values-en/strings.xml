@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shike</string>
+    <string name="brand_english_name">Fasting</string>
+    <string name="brand_tagline">Find your natural eating rhythm</string>
+
+    <string name="nav_today">Today</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_trends">Trends</string>
+    <string name="nav_learn">Learn</string>
+
+    <string name="shortcut_start_fast_short">Start Fast</string>
+    <string name="shortcut_start_fast_long">Start a new fasting session</string>
+    <string name="shortcut_log_water_short">Log Water</string>
+    <string name="shortcut_log_water_long">Quickly log water intake</string>
+    <string name="shortcut_log_weight_short">Log Weight</string>
+    <string name="shortcut_log_weight_long">Record current weight</string>
+    <string name="shortcut_checkin_short">Daily Check-in</string>
+    <string name="shortcut_checkin_long">Record body feeling and sleep</string>
+
+    <string name="widget_2x2_name">Shike · Fasting Ring (2×2)</string>
+    <string name="widget_4x2_name">Shike · Fasting Rhythm (4×2)</string>
+    <string name="widget_4x4_name">Shike · Today Overview (4×4)</string>
+    <string name="widget_desc_2x2">View current fasting progress and remaining time</string>
+    <string name="widget_desc_4x2">View fasting status, schedule, and quick actions</string>
+    <string name="widget_desc_4x4">Overview of fasting, hydration, check-ins, and trends</string>
+
+    <string name="channel_fasting_name">Fasting Reminders</string>
+    <string name="channel_fasting_desc">Upcoming fast, start time, goal completion, and eating window reminders</string>
+    <string name="channel_ongoing_name">Ongoing Fasting Timer</string>
+    <string name="channel_ongoing_desc">Live elapsed timer notification while fasting</string>
+    <string name="channel_water_name">Hydration Reminders</string>
+    <string name="channel_water_desc">Gentle water reminders that stop once your daily goal is met</string>
+    <string name="channel_checkin_name">Weight &amp; Check-in Reminders</string>
+    <string name="channel_checkin_desc">Weight tracking, daily reflection, and weekly summary reminders</string>
+</resources>

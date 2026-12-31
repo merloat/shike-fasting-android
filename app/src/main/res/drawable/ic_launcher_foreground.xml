@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Original Shike Brand Mark: Geometric circular rhythm arc + botanical sprout leaf + sunrise dot -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle inner pine halo -->
+    <path
+        android:fillColor="#1B5241"
+        android:pathData="M54,22 A32,32 0 1,1 53.99,22 Z" />
+
+    <!-- Track ring (low contrast mint) -->
+    <path
+        android:strokeColor="#316F58"
+        android:strokeWidth="6.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M54,28 A26,26 0 1,1 53.99,28" />
+
+    <!-- Active rhythm arc in signature Lime Green (#BEF264) -->
+    <path
+        android:strokeColor="#BEF264"
+        android:strokeWidth="6.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M54,28 A26,26 0 1,1 32.5,68.5" />
+
+    <!-- Stylized organic botanical leaf inside the clock ring -->
+    <path
+        android:fillColor="#DDF5DC"
+        android:pathData="M54,40 C63,40 68,47 68,56 C61,58 55,63 54,68 C47,65 42,59 42,51 C42,44 47,40 54,40 Z" />
+
+    <!-- Leaf central vein / clock hand accent -->
+    <path
+        android:strokeColor="#123F32"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M54,66 L54,48 M54,55 L61,50" />
+
+    <!-- Warm dawn accent dot -->
+    <path
+        android:fillColor="#FFD68A"
+        android:pathData="M34,37 m-3.6,0 a3.6,3.6 0 1,0 7.2,0 a3.6,3.6 0 1,0 -7.2,0" />
+</vector>
